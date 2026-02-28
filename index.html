@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Thais Arispe | Auxiliar Contable</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+    content="Apoyo de gestión financiera para pequeñas empresas, negocios y emprendimientos. Registro de ingresos y gastos, manejo de cuentas, facturación y organización contable." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="main-header">
+    <div class="container header-content">
+      <div class="logo">
+        <span class="logo-mark">TAV</span>
+        <span class="logo-text">Thais Dayana Arispe Vargas</span>
+      </div>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <button class="nav-toggle" aria-label="Abrir menú">
+          <span class="nav-line"></span>
+          <span class="nav-line"></span>
+          <span class="nav-line"></span>
+        </button>
+        <ul class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#sobre">Sobre mí</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="section hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-eyebrow" id="typewriter">Auxiliar Contable para pequeñas empresas</p>
+          <h1 id="hero-title">
+            Ordeno tus finanzas para que tú puedas enfocarte en hacer crecer tu negocio.
+          </h1>
+          <p class="hero-subtitle">
+            Soy auxiliar contable con experiencia en estaciones de servicio y atención
+            al cliente en empresas comerciales. Acompaño a pequeñas empresas, negocios
+            y emprendimientos en la organización diaria de su contabilidad.
+          </p>
+          <ul class="value-list">
+            <li>Registro ordenado de ingresos y gastos en sistemas.</li>
+            <li>Manejo básico de cuentas por cobrar y por pagar.</li>
+            <li>Apoyo en facturación y archivo de documentación.</li>
+            <li>Soporte en la preparación de informes financieros e impuestos.</li>
+          </ul>
+          <div class="hero-actions">
+            <a href="#contacto" class="btn-primary">Agenda una consulta</a>
+            <button class="btn-secondary" type="button" data-open-modal="asesoria-modal">
+              Ver cómo puedo ayudarte
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-photo-wrapper">
+            <img src="img/foto-perfil.png" alt="Fotografía profesional de la auxiliar contable" class="hero-photo" />
+          </div>
+          <h3 style="text-align: center; margin-top: -0.5rem; margin-bottom: 2rem; color: var(--color-text);">
+            Thais Dayana Arispe Vargas
+          </h3>
+          <div class="hero-video"
+            style="text-align: center; background-color: var(--color-bg-alt); padding: 1.5rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-soft);">
+            <p style="margin-top: 0; margin-bottom: 1rem; font-weight: 500;">
+              ¿Quieres saber más sobre lo que hace un auxiliar contable?
+            </p>
+            <a href="https://www.youtube.com/watch?v=QxT3jBdkO1Q" target="_blank" rel="noopener noreferrer"
+              class="btn-primary"
+              style="display: inline-flex; align-items: center; gap: 0.5rem; background: #ff0000; box-shadow: 0 4px 14px rgba(255, 0, 0, 0.3);">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M21.582 6.186a2.506 2.506 0 0 0-1.762-1.766C18.265 4 12 4 12 4s-6.264 0-7.82.42a2.505 2.505 0 0 0-1.762 1.766C2 7.74 2 12 2 12s0 4.261.418 5.814a2.506 2.506 0 0 0 1.762 1.766C5.735 20 12 20 12 20s6.265 0 7.82-.42a2.506 2.506 0 0 0 1.762-1.766C22 16.261 22 12 22 12s0-4.26-.418-5.814zM9.99 15.659v-7.32l6.49 3.66-6.49 3.66z" />
+              </svg>
+              Ver video en YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section" aria-labelledby="sobre-title">
+      <div class="container section-grid">
+        <div class="section-header">
+          <h2 id="sobre-title">Sobre la profesional</h2>
+          <p class="section-intro">
+            Auxiliar contable con formación en comercio internacional, experiencia en
+            empresas reales y una fuerte orientación al orden, la responsabilidad y el
+            trato humano.
+          </p>
+
+          <div class="about-images" style="margin-top: 2.5rem; display: grid; gap: 1.5rem;">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=600"
+              alt="Trabajo contable"
+              style="width: 100%; border-radius: var(--radius-lg); object-fit: cover; aspect-ratio: 4/3; box-shadow: var(--shadow-soft);"
+              data-animate>
+            <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&q=80&w=600"
+              alt="Organización financiera"
+              style="width: 100%; border-radius: var(--radius-lg); object-fit: cover; aspect-ratio: 4/3; box-shadow: var(--shadow-soft);"
+              data-animate>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <article class="card">
+            <h3>Biografía profesional</h3>
+            <p>
+              Soy <strong>Thais Dayana Arispe Vargas</strong>, auxiliar contable boliviana
+              con experiencia en apoyo administrativo y financiero en contextos reales:
+              estaciones de servicio y comercios de artículos de construcción. Me
+              caracterizo por ser trabajadora, alegre, organizada y responsable.
+            </p>
+            <p>
+              Disfruto encontrar orden dentro del caos de los papeles, tickets y
+              facturas, y convertir esa información en registros claros que ayuden al
+              dueño del negocio a tomar mejores decisiones.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Formación académica</h3>
+            <ul class="timeline">
+              <li>
+                <h4>Auxiliar Contable</h4>
+                <p>Universidad Gabriel René Moreno · Graduada con honores académicos, 2024</p>
+              </li>
+              <li>
+                <h4>Licenciatura en Comercio Internacional (en curso)</h4>
+                <p>Universidad Privada de Santa Cruz de la Sierra · Beca Fundación</p>
+              </li>
+              <li>
+                <h4>Bachiller en Humanidades</h4>
+                <p>Colegio Isabel Saavedra · Diploma Alumno Destacado, 2024</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Programas y cursos</h3>
+            <ul class="pill-list">
+              <li>Aspire Leaders Program · Liderazgo y crecimiento personal</li>
+              <li>Programa de Desarrollo Profesional · Horizontes Libres</li>
+              <li>Curso de Pintura · Instituto Metanoia, 2025</li>
+              <li>Inglés · Nivel avanzado</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Experiencia laboral</h3>
+            <div class="experience-item">
+              <h4>Auxiliar contable en estación de servicio / gasolinera</h4>
+              <p class="experience-meta">Apoyo administrativo y contable</p>
+              <ul>
+                <li>Manejo de contabilidad básica y registros diarios.</li>
+                <li>Atención y coordinación con proveedores.</li>
+                <li>Organización de libros de entrada y salida.</li>
+                <li>Mantenimiento de archivos físicos y digitales.</li>
+                <li>Cuidado del orden y limpieza del área de trabajo.</li>
+              </ul>
+            </div>
+            <div class="experience-item">
+              <h4>Vendedor · Atención al cliente en artículos de construcción</h4>
+              <p class="experience-meta">Servicio al cliente y soporte administrativo</p>
+              <ul>
+                <li>Recepción y acompañamiento de clientes en tienda.</li>
+                <li>Apoyo a proveedores y recepción de mercadería.</li>
+                <li>Organización de libro de entrada y salida.</li>
+                <li>Archivo y orden de documentación de ventas.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="section section-alt" aria-labelledby="servicios-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="servicios-title">Servicios para tu negocio</h2>
+          <p class="section-intro">
+            Apoyo de gestión financiera y administrativa para pequeñas empresas, negocios
+            familiares y emprendimientos que necesitan orden sin complicarse con la
+            contabilidad.
+          </p>
+        </header>
+
+        <div class="services-grid">
+          <article class="card service-card">
+            <h3>Registro de ingresos y gastos</h3>
+            <p>
+              Registro diario de ventas, compras y gastos en sistemas o planillas
+              estructuradas, asegurando que cada movimiento quede correctamente
+              documentado.
+            </p>
+            <ul>
+              <li>Diseño de planillas simples y claras.</li>
+              <li>Categorización básica de gastos.</li>
+              <li>Seguimiento de movimientos de caja.</li>
+            </ul>
+            <p class="service-target">
+              <strong>Ideal para:</strong> Emprendimientos y pequeños comercios que
+              empiezan a crecer.
+            </p>
+          </article>
+
+          <article class="card service-card">
+            <h3>Organización de documentación</h3>
+            <p>
+              Orden y archivo de facturas, boletas y documentación clave para que siempre
+              sepas dónde está la información que necesitas.
+            </p>
+            <ul>
+              <li>Clasificación por tipo, fecha y proveedor.</li>
+              <li>Creación de carpetas físicas y digitales.</li>
+              <li>Preparación de información para el contador.</li>
+            </ul>
+            <p class="service-target">
+              <strong>Ideal para:</strong> Negocios que tienen papeles acumulados y poco
+              tiempo para organizarlos.
+            </p>
+          </article>
+
+          <article class="card service-card">
+            <h3>Apoyo en facturación e impuestos</h3>
+            <p>
+              Soporte operativo para la emisión de facturas, control de notas y
+              preparación de la información que el profesional contable utilizará para
+              declaraciones de impuestos.
+            </p>
+            <ul>
+              <li>Control de correlativos de facturas.</li>
+              <li>Revisión básica de información antes de enviar al contador.</li>
+              <li>Seguimiento de documentos faltantes.</li>
+            </ul>
+            <p class="service-target">
+              <strong>Ideal para:</strong> Empresas pequeñas que trabajan con un
+              contador externo y necesitan apoyo interno.
+            </p>
+          </article>
+        </div>
+
+        <div class="benefits">
+          <h3>Beneficios para tus finanzas</h3>
+          <ul class="benefits-list">
+            <li>Visibilidad más clara de cómo se mueve tu dinero.</li>
+            <li>Menos estrés al momento de preparar impuestos.</li>
+            <li>Mejor comunicación con tu contador.</li>
+            <li>Más tiempo para dedicarlo a tu negocio y a tus clientes.</li>
+          </ul>
+        </div>
+
+        <div class="audience">
+          <h3>Público objetivo</h3>
+          <p>
+            Trabajo especialmente con <strong>pequeñas empresas, negocios locales y
+              emprendimientos</strong> que buscan a alguien de confianza para apoyarles en
+            la gestión operativa de su contabilidad sin perder la cercanía y el trato
+            humano.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section section-alt" aria-labelledby="contacto-title">
+      <div class="container contact-grid">
+        <div>
+          <header class="section-header">
+            <h2 id="contacto-title">Contacto</h2>
+            <p class="section-intro">
+              Cuéntame sobre tu empresa o emprendimiento y revisemos juntos cómo puedo
+              ayudarte a ordenar tu información financiera.
+            </p>
+          </header>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required />
+                <p class="field-error" data-error-for="nombre"></p>
+              </div>
+              <div class="form-field">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required />
+                <p class="field-error" data-error-for="email"></p>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="empresa">Empresa o emprendimiento</label>
+                <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu negocio (opcional)" />
+              </div>
+              <div class="form-field">
+                <label for="tipo-negocio">Tipo de negocio</label>
+                <select id="tipo-negocio" name="tipo-negocio">
+                  <option value="">Selecciona una opción</option>
+                  <option value="pequena-empresa">Pequeña empresa</option>
+                  <option value="negocio-familiar">Negocio familiar</option>
+                  <option value="emprendimiento">Emprendimiento</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="mensaje">¿En qué necesitas apoyo?</label>
+              <textarea id="mensaje" name="mensaje" rows="4"
+                placeholder="Cuéntame brevemente qué tipo de apoyo contable necesitas." required></textarea>
+              <p class="field-error" data-error-for="mensaje"></p>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn-primary" type="submit">Enviar mensaje</button>
+              <p class="form-success" id="form-success" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-info">
+          <div class="card">
+            <h3>Datos de contacto</h3>
+            <ul class="contact-list">
+              <li>
+                <strong>Celular:</strong>
+                <a href="https://wa.me/59168836626" target="_blank" rel="noopener noreferrer">
+                  +591 68836626
+                </a>
+              </li>
+              <li>
+                <strong>Correo:</strong>
+                <a href="mailto:thaisdayav@gmail.com">
+                  thaisdayav@gmail.com
+                </a>
+              </li>
+              <li>
+                <strong>Ubicación:</strong>
+                Santa Cruz · Bolivia
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Redes profesionales</h3>
+            <ul class="social-list">
+              <li>
+                <a href="https://wa.me/59168836626" target="_blank" rel="noopener noreferrer">
+                  Iniciar chat por WhatsApp
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/thaisdayav" target="_blank" rel="noopener noreferrer">
+                  Ver perfil en LinkedIn
+                </a>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>
+        © <span id="year"></span> Thais Dayana Arispe Vargas · Auxiliar contable.
+      </p>
+      <a href="#inicio" class="back-to-top">Volver arriba</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="asesoria-modal" aria-hidden="true" role="dialog">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="document">
+      <button class="modal-close" type="button" aria-label="Cerrar" data-close-modal>
+        ×
+      </button>
+      <h3>¿Cómo sería una asesoría contigo?</h3>
+      <p>
+        En una primera reunión revisaremos cómo llevas hoy tus ingresos, gastos y
+        documentos. A partir de eso, definiremos un sistema simple y realista que puedas
+        mantener en el día a día, y acordaremos la forma en que te acompañaré de manera
+        continua.
+      </p>
+      <p>
+        Puedes empezar escribiéndome por WhatsApp o llenando el formulario de contacto,
+        y coordinamos horarios según la disponibilidad de ambos.
+      </p>
+      <a href="https://wa.me/59168836626" target="_blank" rel="noopener noreferrer" class="btn-primary modal-cta">
+        Hablar por WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
